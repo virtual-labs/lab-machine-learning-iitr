@@ -16,62 +16,62 @@
     "short-name": "artificial-neural-network",
     "repo": "https://github.com/virtual-labs/exp-artificial-neuralnet-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Single Layer Perceptron for Binary Classification",
     "short-name": "single-layer-perceptron",
     "repo": "https://github.com/virtual-labs/exp-singlelayer-perceptron-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Linear Regression",
     "short-name": "linear-regression",
     "repo": "https://github.com/virtual-labs/exp-linear-regression-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "K-Means Clustering",
     "short-name": "kmeans-clustering",
     "repo": "https://github.com/virtual-labs/exp-kmeans-clustering-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "K-Means Optimization using Elbow and Silhouette Methods",
     "short-name": "kmeans-optimization",
     "repo": "https://github.com/virtual-labs/exp-kmeans-optimization-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Naive Bayes Classifier",
     "short-name": "naive-bayes",
     "repo": "https://github.com/virtual-labs/exp-naive-bayes-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Find-S Algorithm",
     "short-name": "find-s-algorithm",
     "repo": "https://github.com/virtual-labs/exp-find-s-algorithm-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "K-Nearest Neighbors (K-NN) Classifier",
     "short-name": "knn-classifier",
     "repo": "https://github.com/virtual-labs/exp-knn-classifier-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Multi-Layer Perceptron (MLP)",
     "short-name": "multi-layer-perceptron",
     "repo": "https://github.com/virtual-labs/exp-multilayer-perceptron-iitr",
-    "tag": "v1.0.0",
+    "tag": "v1.0.1",
     "deploy": true
   },
   {
@@ -79,14 +79,14 @@
     "short-name": "document-classification",
     "repo": "https://github.com/virtual-labs/exp-document-classification-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Hierarchical Clustering",
     "short-name": "hierarchical-clustering",
     "repo": "https://github.com/virtual-labs/exp-hierarchical-clustering-iitr",
     "tag": "v1.0.0",
-    "deploy": true
+    "deploy": false
   },
   {
     "name": "Decision Tree using ID3 Algorithm",
